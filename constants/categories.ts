@@ -1,0 +1,47 @@
+export const EXERCISE_CATEGORIES = [
+  { value: 'chest', label: 'Chest', icon: '💪' },
+  { value: 'back', label: 'Back', icon: '🔙' },
+  { value: 'legs', label: 'Legs', icon: '🦵' },
+  { value: 'shoulders', label: 'Shoulders', icon: '💪' },
+  { value: 'arms', label: 'Arms', icon: '💪' },
+  { value: 'core', label: 'Core', icon: '⚡' },
+  { value: 'cardio', label: 'Cardio', icon: '🏃' },
+  { value: 'olympic', label: 'Olympic', icon: '🏋️' },
+  { value: 'other', label: 'Other', icon: '📦' },
+] as const;
+
+export const EQUIPMENT_TYPES = [
+  { value: 'barbell', label: 'Barbell' },
+  { value: 'dumbbell', label: 'Dumbbell' },
+  { value: 'machine', label: 'Machine' },
+  { value: 'bodyweight', label: 'Bodyweight' },
+  { value: 'cable', label: 'Cable' },
+  { value: 'kettlebell', label: 'Kettlebell' },
+  { value: 'resistance_band', label: 'Resistance Band' },
+  { value: 'other', label: 'Other' },
+] as const;
+
+export const MUSCLE_GROUPS = [
+  'pectorals',
+  'upper pectorals',
+  'lower pectorals',
+  'lats',
+  'mid back',
+  'lower back',
+  'rear delts',
+  'quads',
+  'hamstrings',
+  'glutes',
+  'calves',
+  'anterior delts',
+  'lateral delts',
+  'posterior delts',
+  'traps',
+  'biceps',
+  'triceps',
+  'abs',
+  'obliques',
+  'full body',
+  'cardio',
+  'grip',
+] as const;

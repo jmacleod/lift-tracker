@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "lift-tracker",
+    "name": "Lift Tracker",
     "slug": "lift-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,16 +8,28 @@
     "scheme": "lifttracker",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "description": "Track your workouts with programs, exercises, and progress history",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.lifttracker",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "com.i10tt.lifttracker",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "permissions": [],
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
@@ -44,6 +56,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f8329bd7-553e-4fd9-af2c-a040a97944d9"
+      }
     }
   }
 }
